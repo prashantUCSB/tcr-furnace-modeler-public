@@ -1,0 +1,50 @@
+{
+  "MRL 906-HT": {
+    "tube_length_mm": 1200,
+    "tube_id_mm": 100,
+    "flat_zone_length_mm": 400,
+    "zone1_length_mm": 400,
+    "zone2_length_mm": 400,
+    "zone3_length_mm": 400,
+    "n_slots": 25,
+    "slot_pitch_mm": 6.35,
+    "boat_start_mm": 350,
+    "tc1_pos_mm": 200,
+    "tc2_pos_mm": 600,
+    "tc3_pos_mm": 1000,
+    "max_temp_C": 1100,
+    "notes": "TCR MRL 906-HT horizontal tube furnace"
+  },
+  "Lindberg Blue M": {
+    "tube_length_mm": 1100,
+    "tube_id_mm": 95,
+    "flat_zone_length_mm": 380,
+    "zone1_length_mm": 367,
+    "zone2_length_mm": 366,
+    "zone3_length_mm": 367,
+    "n_slots": 25,
+    "slot_pitch_mm": 6.35,
+    "boat_start_mm": 320,
+    "tc1_pos_mm": 184,
+    "tc2_pos_mm": 550,
+    "tc3_pos_mm": 917,
+    "max_temp_C": 1100,
+    "notes": "Lindberg Blue M 55035 horizontal tube furnace"
+  },
+  "SH Furnace": {
+    "tube_length_mm": 1000,
+    "tube_id_mm": 90,
+    "flat_zone_length_mm": 350,
+    "zone1_length_mm": 333,
+    "zone2_length_mm": 334,
+    "zone3_length_mm": 333,
+    "n_slots": 20,
+    "slot_pitch_mm": 6.35,
+    "boat_start_mm": 300,
+    "tc1_pos_mm": 167,
+    "tc2_pos_mm": 500,
+    "tc3_pos_mm": 833,
+    "max_temp_C": 1100,
+    "notes": "SH diffusion/oxidation furnace"
+  }
+}
